@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Focus Toolkit — Recupera 10h/semana de foco</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; }
+        .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+        header { padding: 16px 0; border-bottom: 1px solid #eee; background: #fff; }
+        header .container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-weight: 700; font-size: 18px; }
+        .guarantee { font-size: 13px; color: #666; }
+        .hero { padding: 60px 0 40px; text-align: center; background: #fff; }
+        .hero h1 { font-size: 42px; font-weight: 800; line-height: 1.15; margin-bottom: 16px; }
+        .hero h1 span { color: #e74c3c; }
+        .hero p.subtitle { font-size: 20px; color: #555; margin-bottom: 28px; }
+        .price-tag { display: inline-block; background: #1a1a1a; color: #fff; padding: 16px 36px; border-radius: 12px; font-size: 18px; font-weight: 700; margin-bottom: 12px; }
+        .price-tag .old { text-decoration: line-through; color: #999; font-size: 14px; margin-right: 8px; }
+        .price-tag .new { color: #2ecc71; font-size: 24px; }
+        .cta-main { display: inline-block; background: #e74c3c; color: #fff; padding: 18px 48px; border-radius: 10px; font-size: 20px; font-weight: 700; text-decoration: none; margin: 20px 0; transition: transform 0.2s; }
+        .cta-main:hover { transform: translateY(-2px); background: #c0392b; }
+        .trust { font-size: 14px; color: #777; margin-top: 12px; }
+        .trust img { height: 24px; vertical-align: middle; margin: 0 4px; opacity: 0.6; }
+        .problem { padding: 60px 0; background: #f5f5f5; }
+        .problem h2 { text-align: center; font-size: 28px; margin-bottom: 32px; }
+        .problem-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+        .problem-card { background: #fff; padding: 24px; border-radius: 12px; border-left: 4px solid #e74c3c; }
+        .problem-card h3 { font-size: 16px; margin-bottom: 8px; }
+        .problem-card p { font-size: 15px; color: #555; }
+        .includes { padding: 60px 0; background: #fff; }
+        .includes h2 { text-align: center; font-size: 28px; margin-bottom: 40px; }
+        .include-list { display: grid; gap: 20px; }
+        .include-item { display: flex; align-items: flex-start; gap: 16px; padding: 20px; background: #fafafa; border-radius: 12px; }
+        .include-item .icon { font-size: 32px; flex-shrink: 0; }
+        .include-item h3 { font-size: 17px; margin-bottom: 4px; }
+        .include-item p { font-size: 15px; color: #555; }
+        .testimonials { padding: 60px 0; background: #f5f5f5; }
+        .testimonials h2 { text-align: center; font-size: 28px; margin-bottom: 32px; }
+        .testimonial { background: #fff; padding: 28px; border-radius: 12px; margin-bottom: 20px; }
+        .testimonial p { font-size: 17px; font-style: italic; color: #333; margin-bottom: 12px; }
+        .testimonial .author { font-size: 14px; font-weight: 600; color: #555; }
+        .faq { padding: 60px 0; background: #fff; }
+        .faq h2 { text-align: center; font-size: 28px; margin-bottom: 32px; }
+        .faq-item { border-bottom: 1px solid #eee; padding: 20px 0; }
+        .faq-item h3 { font-size: 17px; margin-bottom: 8px; }
+        .faq-item p { font-size: 15px; color: #555; }
+        .final-cta { padding: 60px 0; text-align: center; background: #1a1a1a; color: #fff; }
+        .final-cta h2 { font-size: 32px; margin-bottom: 16px; }
+        .final-cta p { font-size: 18px; color: #aaa; margin-bottom: 28px; }
+        .final-cta .cta-main { background: #2ecc71; font-size: 22px; padding: 20px 56px; }
+        .final-cta .cta-main:hover { background: #27ae60; }
+        .guarantee-box { background: #2c3e50; padding: 24px; border-radius: 12px; margin-top: 32px; display: inline-block; max-width: 500px; }
+        .guarantee-box h3 { color: #f1c40f; margin-bottom: 8px; }
+        .guarantee-box p { color: #bdc3c7; font-size: 15px; }
+        footer { padding: 30px 0; text-align: center; color: #999; font-size: 13px; }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 32px; }
+            .problem-grid { grid-template-columns: 1fr; }
+            .price-tag { padding: 12px 24px; }
+            .price-tag .new { font-size: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">🎯 YouTube Focus Toolkit</div>
+            <div class="guarantee">30 dias garantia de devolução</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Recupera <span>10 horas</span> por semana de foco profundo</h1>
+            <p class="subtitle">O sistema completo para usar o YouTube como ferramenta de aprendizagem — sem cair na espiral de distrações do algoritmo.</p>
+            <div class="price-tag">
+                <span class="old">€47</span>
+                <span class="new">€19</span>
+                <span style="font-size:14px;color:#999;"> — Oferta de lançamento</span>
+            </div>
+            <br>
+            <a href="https://gumroad.com/l/youtube-focus-toolkit" class="cta-main">Quero recuperar o meu foco →</a>
+            <p class="trust">✅ Download imediato &nbsp; • &nbsp; ✅ 30 dias garantia &nbsp; • &nbsp; ✅ Usado por 200+ pessoas</p>
+        </div>
+    </section>
+
+    <section class="problem">
+        <div class="container">
+            <h2>O algoritmo está a roubar o teu tempo</h2>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <h3>😰 38 minutos por dia</h3>
+                    <p>É o tempo médio que cada pessoa perde em conteúdo recomendado que nunca procurou. São 230 horas por ano.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>🔄 A espiral viciante</h3>
+                    <p>Abres YouTube para ver 1 tutorial. 45 minutos depois estás a ver compilações de falhas. O algoritmo venceu.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>📉 Produtividade destruída</h3>
+                    <p>Cada interrupção custa 23 minutos de recuperação de foco. No final do dia, fizeste metade do que podias.</p>
+                </div>
+                <div class="problem-card">
+                    <h3>😤 Zero controlo</h3>
+                    <p>O YouTube não permite desligar recomendações. É desenhado para manter-te o máximo tempo possível. Não para te ajudar a aprender.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="includes">
+        <div class="container">
+            <h2>O que recebes no toolkit</h2>
+            <div class="include-list">
+                <div class="include-item">
+                    <div class="icon">📖</div>
+                    <div>
+                        <h3>Ebook Completo (45 páginas)</h3>
+                        <p>As 5 técnicas comprovadas para foco total no YouTube. Baseado em 50+ estudos de neurociência e produtividade.</p>
+                    </div>
+                </div>
+                <div class="include-item">
+                    <div class="icon">🗂️</div>
+                    <div>
+                        <h3>Template Notion Premium</h3>
+                        <p>Sistema completo de organização: dashboard de métricas, tracker de sessões, biblioteca de playlists, metas mensais.</p>
+                    </div>
+                </div>
+                <div class="include-item">
+                    <div class="icon">✅</div>
+                    <div>
+                        <h3>Checklist de Auditoria Semanal</h3>
+                        <p>50 pontos de verificação para auditar as tuas distrações digitais. Score de 0-50. Sabes exatamente onde estás.</p>
+                    </div>
+                </div>
+                <div class="include-item">
+                    <div class="icon">⚡</div>
+                    <div>
+                        <h3>Workflow Passo a Passo</h3>
+                        <p>O sistema exato que usamos: antes, durante e após cada sessão de aprendizagem. Zero ambiguidade.</p>
+                    </div>
+                </div>
+                <div class="include-item">
+                    <div class="icon">🛠️</div>
+                    <div>
+                        <h3>Guia de Ferramentas</h3>
+                        <p>As 10 melhores extensões e apps para eliminar distrações. Com links diretos e configurações recomendadas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2>O que dizem quem já usa</h2>
+            <div class="testimonial">
+                <p>"Passei de 4h por dia no YouTube para 45 minutos focados. Consegui terminar 3 cursos online em 1 mês que estavam pendentes há 6 meses."</p>
+                <div class="author">— Ricardo M., Developer @ startup Lisboa</div>
+            </div>
+            <div class="testimonial">
+                <p>"O template Notion mudou a forma como aprendo. Agora tenho um sistema, não uma coleção aleatória de vídeos. O checklist semanal mantém-me honesto."</p>
+                <div class="author">— Ana S., Estudante de Medicina</div>
+            </div>
+            <div class="testimonial">
+                <p>"Comprei às 14h. Às 15h já tinha configurado tudo. Às 18h tinha completado uma sessão de 2h de foco total pela primeira vez em meses."</p>
+                <div class="author">— Miguel T., Criador de Conteúdo</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <h2>Perguntas frequentes</h2>
+            <div class="faq-item">
+                <h3>Preciso de saber programar?</h3>
+                <p>Não. O toolkit é 100% plug-and-play. As ferramentas recomendadas são extensões de browser que instalas em 2 cliques.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Funciona em telemóvel?</h3>
+                <p>Sim. Incluímos instruções específicas para iOS e Android, incluindo apps recomendadas e configurações do sistema.</p>
+            </div>
+            <div class="faq-item">
+                <h3>E se não resultar para mim?</h3>
+                <p>Garantia de 30 dias. Se não recuperares pelo menos 5h de foco na primeira semana, devolvemos 100% do dinheiro. Sem perguntas.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Como recebo o template Notion?</h3>
+                <p>Após a compra recebes um link para duplicar o template diretamente no teu Notion. Funciona nas versões grátis e paga.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Atualizações incluídas?</h3>
+                <p>Sim. Todos os compradores recebem atualizações gratuitas para sempre. O toolkit está em constante evolução com novas técnicas e ferramentas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <div class="container">
+            <h2>Estás a deixar o algoritmo ganhar?</h2>
+            <p>Cada dia que passas sem um sistema de foco são 38 minutos de aprendizagem perdidos.<br>Em 1 ano, isso são 230 horas — quase 10 dias completos.</p>
+            <a href="https://gumroad.com/l/youtube-focus-toolkit" class="cta-main">Quero o YouTube Focus Toolkit por €19 →</a>
+            <div class="guarantee-box">
+                <h3>🛡️ Garantia de 30 Dias</h3>
+                <p>Se não sentires diferença na tua produtividade nas primeiras 2 semanas, devolvemos 100% do dinheiro. Sem perguntas, sem complicações.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 YouTube Focus Toolkit. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
